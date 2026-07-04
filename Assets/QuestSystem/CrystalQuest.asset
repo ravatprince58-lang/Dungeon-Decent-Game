@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a713afb3a16a0d48b16fc50d4a98a72, type: 3}
+  m_Name: CrystalQuest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questName: Crystal Hunt
+  itemRequired: 3
+  rewardGold: 100
+  rewaredHealth: 50
